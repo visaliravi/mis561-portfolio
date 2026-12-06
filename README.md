@@ -13,7 +13,7 @@ If I did it again, I would test the recommendation against profit per order as w
 
 2. Advancing in Excel & Tableau, Part 2: Account Profitability and Service Tiers. Which single change to Southwest Office Solutions' FY2026 account service policy recovers the most money once the cost of serving each account is charged against the profit it earns?
 
-Published workbook: https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/Muthuvisali_Flex4/AppliedChart?publish=yes
+Published workbook: https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/AccountPortfolioDashboard/AccountPortfolioDashboard
 
 If I did it again, I would test cost to serve against order count as well as account revenue, since the policy charges a flat $400 to Inside Sales accounts placing anywhere from 2 to 17 orders, and rep time plainly scales with orders rather than with revenue.
 

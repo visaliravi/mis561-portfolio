@@ -6,19 +6,23 @@
 
 I am a dual MBA and MS in Management Information Systems candidate at the University of Arizona's Eller College of Management, graduating in Spring 2027. Before graduate school I spent four years in enterprise technology at Cognizant, and I now work as a graduate research and teaching assistant in business analytics. I use data visualization to turn analysis into a recommendation a decision maker can act on in one reading.
 
-[Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose) · [LinkedIn](paste your LinkedIn URL here)
+[Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose) · [LinkedIn](https://www.linkedin.com/in/muthuvisali-ravi/)
 
 ## Featured Work
 
+Each case study starts with a decision a named stakeholder has to make, sizes the dollar impact of one recommendation, and shows how I prioritized it, the same stakeholder and prioritization work I want to do as a product manager.
+
 ### Cut Inside Sales cost to serve to $300: the tier costs $143,600 and earns $126,778
 
-**Client:** Southwest Office Solutions · **For:** Finance lead planning the FY2026 account service policy · **Decision:** which change to the account service policy recovers the most money
+**Client:** Southwest Office Solutions · **For:** Marcus, VP of Sales · **Decision:** which change to the account service policy recovers the most money
 
 **Recommendation:** Reset Inside Sales cost to serve from $400 to $300 per account, saving $35,900 and turning a $16,822 loss into a $19,078 contribution. Pilot it in one region first.
 
 **Built with:** Tableau (calculated fields, focus color, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/SouthwestOfficeSolutionsAccountServicePolicy/AccountPortfolioDashboard)
+[![Preview of the Southwest Office Solutions account portfolio dashboard](https://public.tableau.com/static/images/So/SouthwestOfficeSolutionsAccountServicePolicy/AccountPortfolioDashboard/4_3.png)](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/SouthwestOfficeSolutionsAccountServicePolicy/AccountPortfolioDashboard)
+
+[Explore the Inside Sales cost to serve dashboard on Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/SouthwestOfficeSolutionsAccountServicePolicy/AccountPortfolioDashboard)
 
 ### Replace the 440 cards that cannot tap and expire after six months, for $3,520
 
@@ -28,21 +32,25 @@ I am a dual MBA and MS in Management Information Systems candidate at the Univer
 
 **Built with:** Tableau (parameters, calculated fields, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/BearDownBankContactlessCardReplacement/ExploratoryDash)
+[![Preview of the Bear Down Bank contactless card replacement dashboard](https://public.tableau.com/static/images/Be/BearDownBankContactlessCardReplacement/ExploratoryDash/4_3.png)](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/BearDownBankContactlessCardReplacement/ExploratoryDash)
+
+[Explore the contactless card replacement dashboard on Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/BearDownBankContactlessCardReplacement/ExploratoryDash)
 
 ### Mail the Wildcat Rewards pilot to five Southwest states: 44% of customers qualify
 
 **Client:** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** where to send the Wildcat Rewards pilot mailing
 
-**Recommendation:** Mail Texas, Colorado, Nevada, Utah and New Mexico, where 97 of 221 customers qualify at a 670 FICO cutoff, against 17% in every other state.
+**Recommendation:** Mail Texas, Colorado, Nevada, Utah and New Mexico, where 97 of 221 customers qualify at a 670 FICO cutoff, against 17% in the rest of the country.
 
 **Built with:** Tableau (parameters, FIXED LOD calculations, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/WildcatRewardsPre-ApprovalPilotGroupRecommendation/ExploratoryDashboard)
+[![Preview of the Wildcat Rewards pilot group dashboard](https://public.tableau.com/static/images/Wi/WildcatRewardsPre-ApprovalPilotGroupRecommendation/ExploratoryDashboard/4_3.png)](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/WildcatRewardsPre-ApprovalPilotGroupRecommendation/ExploratoryDashboard)
+
+[Explore the Wildcat Rewards pilot group dashboard on Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/WildcatRewardsPre-ApprovalPilotGroupRecommendation/ExploratoryDashboard)
 
 ## More Work
 
-**Southwest Office Solutions Product Profitability Analysis:** which product subcategory belongs on next fiscal year's margin recovery plan (Advancing in Excel and Tableau, Pt. 1). [Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/Muthuvisali_Flex3/ExploratoryDash)
+**Southwest Office Solutions Product Profitability Analysis:** which product subcategory belongs on next fiscal year's margin recovery plan (Advancing in Excel and Tableau, Pt. 1). [Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/SouthwestOfficeSolutionsProfitbyStateandProductSubcategory/ExploratoryDash)
 
 **Brand Standard Application in Tableau:** an IMDb dashboard rebuilt to the brand guide for Dana Ruiz, VP of Advertising Sales. [Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/DataPlusMovies2000-2023_17955008928030/DataMoviesIMDBDashboard)
 
@@ -56,17 +64,19 @@ I am a dual MBA and MS in Management Information Systems candidate at the Univer
 
 **Adobe Express:** Data Storytelling (completed November 2, 2026) and Product Pitch with Generative AI (completed November 10, 2026). The deliverables are in the [adobe folder](https://github.com/visaliravi/mis561-portfolio/tree/main/adobe).
 
-**AI Fluency: Framework and Foundations:** [Verify my certificate](https://verify.skilljar.com/c/7uj2kaoipt9b), also saved in the [ai folder](https://github.com/visaliravi/mis561-portfolio/tree/main/ai).
+**AI Fluency: Framework and Foundations:** [Verify my certificate](https://verify.skilljar.com/c/7uj2kaoipt9b), also saved in the [ai folder](https://github.com/visaliravi/mis561-portfolio/tree/main/AI).
 
 ## How I Use AI
 
-I use Claude as a second pair of eyes: it critiques screenshots of my dashboards, checks my figures against the data files and helps me tighten wording, and I decide what to keep and record what I reject and why. I do not let AI choose the recommendation or supply numbers, because every figure on my dashboards comes from the source files and I recalculate it myself before publishing. My AI Fluency certificate and the notes on how I work with AI are in the [ai folder](https://github.com/visaliravi/mis561-portfolio/tree/main/ai).
+I use Claude as a second pair of eyes: it critiques screenshots of my dashboards, checks my figures against the data files and helps me tighten wording, and I decide what to keep and record what I reject and why. I do not let AI choose the recommendation or supply numbers, because every figure on my dashboards comes from the source files and I recalculate it myself before publishing. My AI Fluency certificate and the notes on how I work with AI are in the [ai folder](https://github.com/visaliravi/mis561-portfolio/tree/main/AI).
 
 ## Course Log
 
+Dated entries from my course assignments, kept here so the top of this page reads as a portfolio. Each entry has a short summary, and the longer reflections open with a click.
+
 **Southwest Office Solutions Product Profitability Analysis (Advancing in Excel and Tableau, Part 1: Initial E-Commerce Profitability Analysis).** Which single product subcategory should Southwest Office Solutions place on next fiscal year's margin recovery plan?
 
-[Published workbook](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/Muthuvisali_Flex3/ExploratoryDash)
+[Published workbook](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/SouthwestOfficeSolutionsProfitbyStateandProductSubcategory/ExploratoryDash)
 
 If I did it again, I would test the recommendation against profit per order as well as total profit, since Tables and Bookcases rank differently on the two measures and an executive could reasonably ask which one I used.
 
@@ -78,17 +88,21 @@ If I did it again, I would test cost to serve against order count as well as acc
 
 **Power BI certifications, October 2026.** [Power BI story on Tableau Public](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/PowerBICertificates_17906641699740/PowerBIStory)
 
+<details><summary>Read the Power BI reflections (Introduction to DAX and Data Visualization in Power BI)</summary>
+
 Introduction to Power BI.
 
-Introduction to DAX, 10/02/2026. In Flex 4, I calculated net contribution for each account as profit minus cost to serve in a Net Contributions column of my account summary, copied down all 793 accounts, then averaged it across the 78 Managed accounts to get $317 per account against Finance's $500 target. In Power BI I would build that figure as a measure, total profit minus total cost to serve, divided by the number of Managed accounts in view, and keep only Tier and Cost to Serve as calculated columns, since those are fixed properties of each account. The reason is that this number has to respond to whatever the reader filters: a column copied down the rows is frozen at refresh and cannot be re-averaged for one region or segment, while a measure recalculates the total and the account count together every time.
+Introduction to DAX, 10/02/2026. In my Part 2 Southwest analysis, I calculated net contribution for each account as profit minus cost to serve in a Net Contributions column of my account summary, copied down all 793 accounts, then averaged it across the 78 Managed accounts to get $317 per account against Finance's $500 target. In Power BI I would build that figure as a measure, total profit minus total cost to serve, divided by the number of Managed accounts in view, and keep only Tier and Cost to Serve as calculated columns, since those are fixed properties of each account. The reason is that this number has to respond to whatever the reader filters: a column copied down the rows is frozen at refresh and cannot be re-averaged for one region or segment, while a measure recalculates the total and the account count together every time.
 
-Data Visualization in Power BI, 10/11/2026. Sarah, I am ready for this role because I can decide where a calculation belongs and what a reader should see first. In Flex 4, my Account List showed every account with net contribution as plain numbers, so Marcus had to scan the whole table to find the 337 accounts that earn less than they cost to serve. Rebuilt in Power BI with conditional formatting on net contribution, the 174 Inside Sales accounts in that group would turn red inside the list he already reads. My Flex 4 recommendation to reset Inside Sales cost to serve to $300 rests on a break-even of $353 per account, which is Inside Sales profit of $126,778 divided by 359 accounts. As a DAX measure, that figure would recalculate by region or segment, so Marcus could test the reset himself.
+Data Visualization in Power BI, 10/11/2026. What I would bring to a product role: I can decide where a calculation belongs and what a reader should see first. In my Part 2 Southwest analysis, my Account List showed every account with net contribution as plain numbers, so Marcus had to scan the whole table to find the 337 accounts that earn less than they cost to serve. Rebuilt in Power BI with conditional formatting on net contribution, the 174 Inside Sales accounts in that group would turn red inside the list he already reads. My Part 2 recommendation to reset Inside Sales cost to serve to $300 rests on a break-even of $353 per account, which is Inside Sales profit of $126,778 divided by 359 accounts. As a DAX measure, that figure would recalculate by region or segment, so Marcus could test the reset himself.
 
-For division of labor, I would use Excel to check a formula or a single file before it goes anywhere, Tableau to explore unfamiliar data and make a one time argument where I control the design, as I did in my Flex 4 justification, and Power BI for reports that refresh on a schedule and that Anita and Marcus filter on their own. My honest gap is that I have never run Power BI Desktop against real company data or published to the Power BI Service. To close it, I would rebuild my Flex 4 account model on a Windows machine, publish it to a test workspace, schedule a refresh, and ask a colleague to try to break it.
+For division of labor, I would use Excel to check a formula or a single file before it goes anywhere, Tableau to explore unfamiliar data and make a one time argument where I control the design, as I did in my Part 2 design justification, and Power BI for reports that refresh on a schedule and that Marcus and Finance filter on their own. My honest gap is that I have never run Power BI Desktop against real company data or published to the Power BI Service. To close it, I would rebuild my Part 2 account model on a Windows machine, publish it to a test workspace, schedule a refresh, and ask a colleague to try to break it.
 
-I used Claude to help draft and edit this entry, and I checked the figures against my own Flex 4 workbook.
+I used Claude to help draft and edit this entry, and I checked the figures against my own Part 2 workbook.
 
-**MIS 561 Advancing in Excel and Tableau Pt. 3, Card Portfolio Review:** Which cards without contactless should Card Operations replace early in one batch at about $8 per card? [Published workbook](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/BearDownBankContactlessCardReplacement/ExploratoryDash)
+</details>
+
+**Advancing in Excel and Tableau, Pt. 3:** Which cards without contactless should Card Operations replace early in one batch at about $8 per card? [Published workbook](https://public.tableau.com/app/profile/muthuvisali.ravichandra.bose/viz/BearDownBankContactlessCardReplacement/ExploratoryDash)
 
 If I did it again, I would test the six month cutoff against how many customers each batch reaches, not only the card count.
 
